@@ -103,3 +103,51 @@ console.log(
 
 // Q10 スコープ
 // xはfoo関数内のスコープで定義されているため、関数の外から参照できない
+
+//  section6
+// Q1 標準組み込みオブジェクト
+console.log(
+    Math. floor(Math.random() *10)
+);
+
+// Q2 コールバック関数
+setTimeout (() => {
+    console.log('Hello World!');
+}, 3000);
+
+// Q3 if
+let num = 10;
+if (num > 0) {
+    console.log('num is greater than 0')
+} else if (num < 0) {
+    console.log('num is less than 0');
+} else if(num === 0) {
+    console.log('num is 0');
+};
+
+// Q4 for
+numbers = [];
+for (let i = 0; i < 100; i ++) {
+    numbers.push(i);
+}
+console.log(numbers);
+
+// Q5 for × if
+let mixed = [4, '2', 5, '8', '9', 0, 1];
+
+for (let i = 0; i < mixed.length; i++) {
+
+    if (typeof mixed[i] === 'number') {
+
+        if (mixed[i] % 2 === 0) {
+            console.log('even');
+        } else {
+            console.log('odd');
+        }
+
+    } else {
+        console.log('not number');
+    }
+}
+
+
