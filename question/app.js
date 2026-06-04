@@ -41,13 +41,11 @@ let playerList = [
 console.log(playerList[1].favorites[1]);
 
 // Q5 四則演算
-console.log(
-    (
-        playerList[0].age +
-        playerList[1].age +
-        playerList[2].age
-    ) / 3
-);
+let totalAge = 0;
+for (let i = 0; i < playerList.length; i++) {
+    totalAge += playerList[i].age;
+}
+console.log(totalAge / playerList.length);
 
 // Q6 関数
 function sayHello() {
@@ -56,18 +54,18 @@ function sayHello() {
 
 sayHello();
 
-let sayWorld = function() {
+let sayWorld = function () {
     console.log('World');
 }
 
 sayWorld();
 
 // Q7 メソッド
-user.birthday ='2000-09-27';
-user.sayHello = function(){
+user.birthday = '2000-09-27';
+user.sayHello = function () {
     console.log('Hello！');
 }
-user. sayHello();
+user.sayHello();
 
 // Q8 引数
 let calc = {};
@@ -76,29 +74,29 @@ calc.add = function (x, y) {
     console.log(x + y);
 };
 
-calc.subtract = function (x, y){
+calc.subtract = function (x, y) {
     console.log(x - y);
 }
 
-calc.multiply = function (x, y){
+calc.multiply = function (x, y) {
     console.log(x * y);
 }
 
-calc.divide =function (x, y){
+calc.divide = function (x, y) {
     console.log(x / y);
 }
 
 calc.add(3, 4);
-calc.subtract(20,10);
+calc.subtract(20, 10);
 calc.multiply(7, 7);
-calc.divide(25,5);
+calc.divide(25, 5);
 
 // Q9 返り値
 function remainder(x, y) {
     return (x % y)
 }
 console.log(
-    '5を3で割った余りは' +  remainder(5,3) +'です'
+    '5を3で割った余りは' + remainder(5, 3) + 'です'
 )
 
 // Q10 スコープ
@@ -107,11 +105,11 @@ console.log(
 //  section6
 // Q1 標準組み込みオブジェクト
 console.log(
-    Math. floor(Math.random() *10)
+    Math.floor(Math.random() * 10)
 );
 
 // Q2 コールバック関数
-setTimeout (() => {
+setTimeout(() => {
     console.log('Hello World!');
 }, 3000);
 
@@ -121,13 +119,13 @@ if (num > 0) {
     console.log('num is greater than 0')
 } else if (num < 0) {
     console.log('num is less than 0');
-} else if(num === 0) {
+} else if (num === 0) {
     console.log('num is 0');
 };
 
 // Q4 for
 numbers = [];
-for (let i = 0; i < 100; i ++) {
+for (let i = 0; i < 100; i++) {
     numbers.push(i);
 }
 console.log(numbers);
@@ -149,5 +147,3 @@ for (let i = 0; i < mixed.length; i++) {
         console.log('not number');
     }
 }
-
-
